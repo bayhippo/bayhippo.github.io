@@ -1,1 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salih Albayrak Science Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-title">Salih Albayrak Science Blog</h1>
+  </header>
 
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Topics and projects">
+      <nav>
+        <ul class="topic-list" id="topic-list">
+          <li><button type="button" class="topic-btn" data-topic="projects">Projects</button></li>
+          <li><button type="button" class="topic-btn is-active" data-topic="physics">Physics</button></li>
+          <li><button type="button" class="topic-btn" data-topic="maths">Maths</button></li>
+          <li><button type="button" class="topic-btn" data-topic="biology">Biology</button></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="center-window" id="center-window">
+      <div class="list-view" id="list-view">
+        <div class="search-bar-row">
+          <label for="tag-search" class="sr-only">Search by tag in current topic</label>
+          <input
+            type="search"
+            id="tag-search"
+            class="tag-search-input"
+            placeholder="Search tags in topic..."
+            autocomplete="off"
+          />
+        </div>
+        <div class="article-grid" id="article-grid"></div>
+      </div>
+
+      <article class="article-view is-hidden" id="article-view">
+        <div class="article-toolbar">
+          <button type="button" id="back-to-list-btn" class="back-btn">&lt;- Back to articles</button>
+        </div>
+        <div class="article-body" id="article-body"></div>
+      </article>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
