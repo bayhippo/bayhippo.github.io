@@ -1,0 +1,24 @@
+<div class="article-prose">
+  <h2>Notes on Axiomatic Set Theory and Relations</h2>
+  <div class="article-meta">Topic: Maths | Tags: set-theory, relations, logic, proofs</div>
+
+  <p>
+    A binary relation $R$ on a set $A$ is a subset $R \subseteq A \times A$. We say $R$ is
+    <strong>antisymmetric</strong> if for all $x, y \in A$:
+    $$(x R y \land y R x) \implies x = y.$$
+  </p>
+
+  <h3>1. Antisymmetry vs. Asymmetry</h3>
+  <p>
+    Unlike antisymmetry, <strong>asymmetry</strong> forbids reflexive pairs altogether:
+    $$\forall x, y \in A, \quad x R y \implies \neg(y R x).$$
+    Setting $y = x$ shows immediately that every asymmetric relation is irreflexive.
+  </p>
+</div>
+
+<aside class="article-figures">
+  <figure>
+    <img src="assets/figures/relation-properties.png" alt="Directed graph comparing antisymmetric and asymmetric relations" />
+    <figcaption>Fig 1. Antisymmetry permits self-loops; asymmetry forbids them.</figcaption>
+  </figure>
+</aside>
