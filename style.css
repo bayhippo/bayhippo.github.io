@@ -4,7 +4,7 @@
   --text-silver: #CBD5E1;
   --text-muted: #94A3B8;
   --accent-red: #FF3333;
-  --accent-yellow: #FACC15;
+  --accent-blue: #38BDF8;
   --link-blue: #38BDF8;
   --link-visited: #818CF8;
   --border-line: #334155;
@@ -38,7 +38,7 @@ a:visited {
 }
 
 a:hover {
-  color: var(--accent-yellow);
+  color: var(--accent-blue);
 }
 
 .sr-only {
@@ -107,14 +107,14 @@ a:hover {
 }
 
 .topic-btn:hover {
-  border-color: var(--accent-yellow);
-  color: var(--accent-yellow);
+  border-color: var(--accent-blue);
+  color: var(--accent-blue);
 }
 
 .topic-btn.is-active {
   border-color: var(--accent-red);
   background-color: var(--bg-panel);
-  color: var(--accent-yellow);
+  color: var(--accent-blue);
   font-weight: bold;
 }
 
@@ -144,7 +144,7 @@ a:hover {
 
 .tag-search-input:focus {
   outline: none;
-  border-color: var(--accent-yellow);
+  border-color: var(--accent-blue);
 }
 
 /* Article Selection Grid */
@@ -194,7 +194,7 @@ a:hover {
 }
 
 .article-card:hover .card-title {
-  color: var(--accent-yellow);
+  color: var(--accent-blue);
 }
 
 .card-tags {
@@ -215,7 +215,7 @@ a:hover {
 
 .back-btn {
   background-color: var(--bg-panel);
-  color: var(--accent-yellow);
+  color: var(--accent-blue);
   border: 1px solid var(--accent-red);
   padding: 4px 10px;
   font-family: inherit;
@@ -237,7 +237,7 @@ a:hover {
 }
 
 .article-prose h2 {
-  color: var(--accent-yellow);
+  color: var(--accent-blue);
   font-size: 1.35rem;
   margin-bottom: 6px;
 }
