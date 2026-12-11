@@ -88,6 +88,9 @@ async function openArticle(article) {
     if (!response.ok) throw new Error("Missing article file");
     const html = await response.text();
     articleBody.innerHTML = html;
+    if (window.MathJax && typeof window.MathJax.typesetPromise === "function") {
+      await window.MathJax.typesetPromise([articleBody]);
+    }
   } catch (err) {
     articleBody.innerHTML = `<p>Error loading <code>${article.file}</code>.</p>`;
   }
