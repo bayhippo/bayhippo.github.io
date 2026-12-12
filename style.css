@@ -232,15 +232,15 @@ a:hover {
 /* Two-Zone Article Layout: Shifted Text Column + Controlled Right Figures */
 .article-body {
   display: grid;
-  grid-template-columns: minmax(0, 68ch) 260px;
-  gap: 48px;
+  grid-template-columns: minmax(0, 88ch) 260px;
+  gap: 36px; /*60*/
   align-items: start;
-  max-width: 1080px;
+  max-width: 1320px;
 }
 
 .article-prose {
   grid-column: 1;
-  padding-left: 44px;
+  padding-left: 40px;
 }
 
 .article-prose h2 {
